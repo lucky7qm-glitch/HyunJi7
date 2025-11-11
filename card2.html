@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="진현지">
+    <meta name="keywords" content="포토폴리오, 영상, 피그마, html, css, js">
+    <meta name="description" name="안녕하세요. 디자인, 영상, 피그마 전문입니다.......">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicons -->
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/app.css">
+
+
+    <title>진현지 포트폴리오</title>
+    <!-- 불러오는 파일보단 항상 내가 만든건 밑에 있어야 합니다. / keywords - 검색하는 단어들  -->
+</head>
+<body>
+    <!-- header (메뉴바) 만들고, footer 만들고, main 만듭니다. 이 순서를 지켜주세요. -->
+    <!-- sticky-top - fixed-top로 대신 사용가능합니다. -->
+    <header id="header" class="sticky-top">
+        <!-- container - 앞에 여백이 있음 -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a href="index.html" class="navbar-brand">Centum Kim
+                    <!-- <img src="./images/logo.svg" alt=""> - Centum Kim 대신 쓸 수 있다. -->
+                    <!-- 글자만 나와도 되고 글자랑 이미지랑같이 나와도 되고 글자 대신 이미지만 나와도 됩니다. -->
+                    <!-- aria - 위젯 만들땐 필요하지만 포폴엔 필요없습니다. -->
+                </a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- me-auto - 양쪽으로 보낸다. -->
+                <div id="navbarNav" class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#skill">Skill</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" id="navbarDropdown" aria-expanded="false" href="index.html#portfolio">Portfolio</a>                        
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <!--li에 item을 주지 않으면 a에는 item을 적어줘야한다. / item - 내용이 나온다. -->
+                                    <li><a class="dropdown-item" href="">디자인</a></li>
+                                    <li><a class="dropdown-item" href="">영 상</a></li>
+                                    <li><a class="dropdown-item" href="">피그마</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="">W E B</a></li>
+                                </ul>                                        
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                    <form class="d-flex">
+                        <input type="search" class="form-control me-3" placeholder="검색하세요......." aria-label="Search">
+                        <button type="submit" class="btn btn-outline-success">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <section id="card">
+            <div class="container my-5">
+                <div class="row">
+                    <div class="col-lg-10 col-md-8 col-sm-12">
+                        <img src="./images/비글.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-sm-12">
+                        <p>설명을 넣어라.......</p>
+                    </div>
+                </div>
+            </div>
+        </section>        
+    </main>
+
+
+      <footer id="footer" class="footer py-3">
+        <div class="container text-center">
+            <a href="#"><span>Copyright &copy; 2025 by 진현지</span></a>
+        </div>
+    </footer>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
